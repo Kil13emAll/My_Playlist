@@ -1,44 +1,100 @@
-Playlist AI Agent
+# Playlist AI Agent
 
-An AI powered music curation agent that builds playlists based on user intent, mood, genre, era, and depth of taste.
+An AI-powered music curation agent designed to create playlists that feel intentional, niche, and emotionally accurate instead of generic.
 
-This project is designed to generate playlists that feel informed, niche, and emotionally accurate rather than generic. Instead of defaulting to the most obvious songs, the agent aims to understand scenes, subgenres, deep cuts, cult favorites, and the difference between mainstream recognition and real musical fit.
+This system focuses on taste, subculture awareness, and deep cuts rather than just popularity.
 
-What It Does
+---
 
-A user can make a request like:
+## Core Idea
 
-“Make me a 90s alternative playlist with deep cuts, a little grunge, a little melancholy, and nothing too obvious.”
+Most playlist systems give you the same obvious songs.
 
-The agent will:
+This project does the opposite.
 
-- interpret the request
-- identify genre, era, mood, and taste depth
-- retrieve relevant artists and songs from a music knowledge base
-- distinguish between essentials, fan favorites, and deep cuts
-- rank songs by authenticity, fit, and flow
-- generate a playlist that feels curated rather than algorithmic
+It interprets user intent and builds playlists that understand:
+- mood
+- era
+- genre
+- subculture
+- depth of taste
 
-Core Goal
+---
 
-Most playlist systems give people the same overplayed songs.
+## Example Request
 
-This project is meant to do the opposite.
+"Make me a 90s alternative playlist with deep cuts, a little grunge, and nothing obvious"
 
-It is built to understand that a great playlist is not just about genre matching. It is about tone, subculture, emotional texture, artist selection, and knowing when to include the obvious song and when to reach for the one that real fans would pick instead.
+Instead of:
+- Smells Like Teen Spirit
+- Black Hole Sun
 
-Example
+You get:
+- Alice in Chains — Rotten Apple
+- Stone Temple Pilots — Lounge Fly
+- Pixies — Gouge Away
+- Hum — Stars
+- Failure — Stuck On You
 
-If someone asks for a 90s playlist, this system should know the difference between:
+---
 
-- radio friendly mainstream hits
-- essential era defining tracks
-- niche scene favorites
-- album cuts that real fans love
-- genre adjacent surprises that still fit the mood
+## How It Works
 
-The goal is to create playlists that feel like they were made by someone with taste.
+1. Planner  
+Converts user input into structured intent
 
-Future Direction
+2. Recommender  
+Pulls candidate tracks from a music knowledge base
 
-This project may eventually use public music metadata and curated internet sources to improve recommendations across genres, eras, and subcultures. The focus is not on popularity. The focus is on relevance, depth, and musical intelligence.
+3. Ranker  
+Scores tracks based on:
+- relevance
+- obscurity
+- mood fit
+- variety
+
+4. Output  
+Returns a curated playlist
+
+---
+
+## Project Structure
+
+playlist-ai-agent/
+│
+├── app.py
+├── models.py
+├── planner.py
+├── recommender.py
+├── ranker.py
+├── catalog.py
+└── README.md
+
+---
+
+## Running It
+
+python app.py
+
+Then enter a request like:
+"dark feminine late night playlist with trip hop and haunting vocals"
+
+---
+
+## Future Improvements
+
+- Expand music knowledge base
+- Add AI language model integration
+- Add playlist explanations
+- Web interface
+- Export to platforms (optional)
+
+---
+
+## Philosophy
+
+A good playlist is not just correct.
+
+It feels right.
+
+This project is about building something that understands that difference.
